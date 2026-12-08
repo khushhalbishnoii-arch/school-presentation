@@ -1,0 +1,29 @@
+body {
+    background-image:url("background-image.png");
+    text-align:center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    align-content: center; 
+    display: flex;
+    flex-direction: column;
+
+}
+button {
+    padding:10px;
+    height: 45px;
+    width: 150px;
+    font-size: 20px; 
+    border-radius: 5%;
+    margin-top: 20px;
+    align-self: center;
+}
+#buttonincr {
+    background-color: green;
+    border:green;
+}
+#buttonsave {
+    background-color: red;
+   border: red;
+}   
